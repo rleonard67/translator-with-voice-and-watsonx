@@ -11,13 +11,11 @@ cors = CORS(app, resources={r"/*": {"origins": "*"}})
 
 @app.route('/', methods=['GET'])
 def index():
-    return None
-
+	return render_template('index.html')
 
 @app.route('/speech-to-text', methods=['POST'])
 def speech_to_text_route():
     return None
-
 
 @app.route('/process-message', methods=['POST'])
 def process_message_route():
